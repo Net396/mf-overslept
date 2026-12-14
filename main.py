@@ -12,6 +12,7 @@ TEXT = (
 
 
 def main():
+    # The bounty caps the line at 120 characters; stay well under.
     assert "\n" not in TEXT and len(TEXT) <= 120, len(TEXT)
     out = os.environ.get("OUTPUT_DIR", "/output")
     os.makedirs(out, exist_ok=True)
